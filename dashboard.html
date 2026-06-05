@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Love Solving Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Subjects</h2>
+        <button class="subject-btn" onclick="loadPhysics()">Physics</button>
+        <button class="subject-btn" onclick="loadChemistry()">Chemistry</button>
+        <button class="subject-btn" onclick="loadMaths()">Mathematics</button>
+        
+        <hr style="border: 0; border-top: 1px solid #334155; margin: 15px 0;">
+        
+        <button class="subject-btn" onclick="loadJeeMockMenu()" style="background: linear-gradient(135deg, #ef4444, #b91c1c); color: white; border: none; box-shadow: 0 4px 6px -1px rgba(239, 68, 68, 0.4);">
+            📝 JEE Mock Tests
+        </button>
+    </div>
+
+    <div class="main-content">
+        <div class="top-bar">
+            <button onclick="showProfile()" class="profile-btn">👤</button>
+        </div>
+
+        <div id="profilePopup" class="profile-popup">
+            <h3>Sandeep</h3>
+            <p>🔥 Streak: <span id="profileStreak" style="font-weight: bold;">0 Days</span></p>
+            <p>⭐ Rating: <span id="profileRank" style="font-weight: bold;">1000</span></p>
+            <p>✅ Solved: <span id="profileSolved" style="font-weight: bold;">0</span></p>
+        </div>
+
+        <h1 id="subjectTitle">Select a Subject</h1>
+
+        <div id="chapterContainer"></div>
+    </div>
+
+    <script src="problems.js"></script>
+    <script src="formulas.js"></script>
+    <script src="papers.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
